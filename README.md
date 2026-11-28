@@ -12,14 +12,23 @@ Using **ZoomCharts Drill Down PRO visuals** and custom Power BI report page tool
 
 ---
 
-## 🖼️ Dashboard Preview
+## 🖼️ Dashboard Preview    
 
 <!-- Replace the image paths below with your actual screenshot file paths in your repo -->
-![Main Dashboard Overview](assets/dashboard_overview.png)
-![Custom Drill-Down Tooltip](assets/tooltip_details.png)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/4e7c67ee-7109-4bb2-973d-28e97da4cfa6"
+       alt="Main dashboard overview"
+       width="800">
+</p>
 
----
-
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/cb00fcaf-b6cd-4455-ba90-4d3d0f501bca"
+       alt="Custom drill-down tooltip"
+       width="500">
+</p>
+ 
+ ---
+ 
 ## 🎯 Business Questions Answered
 In alignment with the challenge brief, this dashboard answers six core operational questions:
 1. **Release Performance:** Are software updates delivered on time, and where do the biggest schedule delays occur?
